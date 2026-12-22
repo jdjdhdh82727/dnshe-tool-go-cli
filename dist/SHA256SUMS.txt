@@ -1,0 +1,5 @@
+37af2aea76fd37fa00ac69875c748182cc6d02812578c230d68a960c08c8c957  dnshe-tool-darwin-amd64.tar.gz
+02b54c8642999f6ae48d5c61b969fd2c04dfafdda49f6cabdca17a76ae00aa5c  dnshe-tool-darwin-arm64.tar.gz
+f6756cc60c10df8509553a786aa05169c13f7e815386e92d2210e0d29bdc5580  dnshe-tool-linux-amd64.tar.gz
+78a7c42fc857672bb69f0d14c7259184020cbd06aa8072bbfce663e7bd2046df  dnshe-tool-linux-arm64.tar.gz
+35a78d6432e33865773b2c4c33ba6cd13e8c6085e928c98fa4cdabef069cbc24  dnshe-tool-windows-amd64.tar.gz
